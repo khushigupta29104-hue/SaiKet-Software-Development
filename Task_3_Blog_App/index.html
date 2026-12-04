@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en"><head><title>Inkwell – Blog Management App</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,700&display=swap"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="responsive.css"><script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem("blogapp.theme"))||"light"}catch(e){}</script></head>
+<body data-page="index"><a class="skip" href="#main">Skip to content</a><header class="nav" id="nav"></header>
+<main id="main">
+<section id="s-home" class="view">
+ <div class="hero wrap"><h1>Write it down. Publish it. Keep it organised.</h1><p>Inkwell is your personal blog workspace: create posts, sort them by category and see how your writing grows, all saved in this browser.</p>
+ <form id="heroSearch" class="herosearch" role="search"><i class="fa-solid fa-magnifying-glass"></i><input id="heroQ" type="search" placeholder="Search blogs by title, description or content" aria-label="Search blogs"><button class="btn">Search</button></form>
+ <div class="chips" id="chips" aria-label="Browse by category"></div></div>
+ <div class="wrap"><div class="sechead"><h2>Featured posts</h2><a href="#featured" class="link">See all featured</a></div><div class="grid" id="homeFeat"></div>
+ <div class="sechead"><h2>Latest published</h2><a href="#explore" class="link">Explore all blogs</a></div><div class="grid" id="homeLatest"></div></div>
+</section>
+<section id="s-explore" class="view" hidden><div class="wrap"><div class="pagehead"><h1>Explore blogs</h1><p>Search, filter by category and sort every published post.</p></div><div class="list"></div></div></section>
+<section id="s-mine" class="view" hidden><div class="wrap"><div class="pagehead row"><div><h1>My blogs</h1><p>Edit, feature or delete your posts. Demo posts can be changed too.</p></div><a class="btn" href="create.html"><i class="fa-solid fa-plus"></i> New blog</a></div><div class="list"></div></div></section>
+<section id="s-featured" class="view" hidden><div class="wrap"><div class="pagehead"><h1>Featured posts</h1><p>Posts you starred appear here and on the home page. Click the star on any card to unfeature it.</p></div><div class="list"></div></div></section>
+<section id="s-dashboard" class="view" hidden><div class="wrap"><div class="pagehead"><h1>Dashboard</h1><p>Live numbers that update whenever you create, edit, like or delete a post.</p></div><div id="dash"></div></div></section>
+<section id="s-about" class="view" hidden><div class="wrap prose"><div class="pagehead"><h1>About this project</h1></div>
+<h2>Project overview</h2><p>Inkwell is a blog management web app built for Task 3 of the SaiKet Software Development Internship. It runs entirely in the browser with no backend.</p>
+<h2>Project objective</h2><p>Give anyone, technical or not, a simple place to create, read, edit, delete, search, categorise and track blog posts.</p>
+<h2>Key features</h2><ul><li>Create and edit with validation, image upload or URL, and live preview</li><li>Search, category filter and four sort orders</li><li>Likes (one per browser, undoable), featured posts, reading time</li><li>Dashboard with statistics that update automatically</li><li>Dark and light themes, responsive layout, keyboard friendly</li></ul>
+<h2>Technologies used</h2><p>HTML5, CSS3, vanilla JavaScript, browser Local Storage, Font Awesome and Google Fonts.</p>
+<h2>How it works</h2><p>Every post is a JSON object saved in Local Storage. Each page reads that data, draws the interface, and writes changes straight back, so a refresh never loses your work. On first visit, ten demo posts are added.</p>
+<h2>Future scope</h2><ul><li>User accounts and a real database</li><li>Rich text or Markdown editor</li><li>Comments, tags and RSS export</li><li>Import and export of posts as JSON</li></ul></div></section>
+</main><footer class="foot"><p>Inkwell &middot; Task 3, SaiKet Software Development Internship. Runs fully in your browser.</p></footer><div id="toasts" aria-live="polite"></div><script src="js/storage.js"></script><script src="js/blog.js"></script><script src="js/dashboard.js"></script><script src="js/app.js"></script></body></html>

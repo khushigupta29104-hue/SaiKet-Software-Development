@@ -1,0 +1,10 @@
+@media (max-width:1020px){#menu a i{display:none}#menu a{padding:8px 9px}}
+@media (max-width:900px){
+ .burger{display:inline-grid;margin-left:auto}.theme{order:3}
+ #menu{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--card);padding:10px 20px 16px;border-bottom:1px solid var(--line);margin:0;box-shadow:var(--sh)}
+ #menu.open{display:flex}#menu a{padding:12px;font-size:1rem}#menu a i{display:inline}
+ .dgrid{grid-template-columns:1fr}}
+@media (max-width:640px){
+ .hero{padding:44px 20px 24px}.herosearch{flex-wrap:wrap;padding:10px}.herosearch input{flex:1 1 60%}.herosearch .btn{flex:1 1 100%}
+ .two{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.pagehead h1{font-size:1.8rem}.form{padding:18px}
+ .bar{grid-template-columns:110px 1fr 22px}.toolbar select{flex:1 1 45%}.sechead{flex-wrap:wrap;gap:6px}.cfoot{flex-wrap:wrap}}
