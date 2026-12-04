@@ -1,0 +1,6 @@
+function renderDashboard(el){const P=Store.posts(),likes=P.reduce((a,p)=>a+p.likes,0),counts={};P.forEach(p=>counts[p.category]=(counts[p.category]||0)+1);
+ const max=Math.max(1,...Object.values(counts)),recent=[...P].sort((a,b)=>b.date-a.date).slice(0,5);
+ const stats=[['fa-newspaper','Total blog posts',P.length],['fa-heart','Total likes',likes],['fa-layer-group','Categories in use',Object.keys(counts).length+' of '+CATS.length],['fa-star','Featured posts',P.filter(p=>p.featured).length]];
+ el.innerHTML=`<div class="stats">${stats.map(s=>`<div class="stat"><i class="fa-solid ${s[0]}"></i><b>${s[2]}</b><span>${s[1]}</span></div>`).join('')}</div>
+ <div class="dgrid"><section class="panel"><h2>Posts by category</h2>${Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([c,n])=>`<div class="bar"><span>${esc(c)}</span><div><i style="width:${n/max*100}%"></i></div><b>${n}</b></div>`).join('')||'<p class="muted">No posts yet.</p>'}</section>
+ <section class="panel"><h2>Recent posts</h2>${recent.map(p=>`<a class="recent" href="blog-details.html?id=${encodeURIComponent(p.id)}"><strong>${esc(p.title)}</strong><span>${esc(p.category)} · ${fmt(p.date)} · ${p.likes} likes</span></a>`).join('')||'<p class="muted">No posts yet.</p>'}</section></div>`}
