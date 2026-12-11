@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Aarav Sharma",
+    "phone": "+91 98765 43210",
+    "email": "aarav.sharma@techwave.in",
+    "company": "TechWave Solutions",
+    "job_title": "Software Engineer",
+    "address": "12 MG Road, Lucknow",
+    "category": "Professional",
+    "notes": "Mentor on the internship project.",
+    "id": "sample01000000000000000000000000",
+    "created_at": "2026-12-10 05:24:04",
+    "updated_at": "2026-12-10 05:24:04"
+  },
+  {
+    "name": "Priya Verma",
+    "phone": "+91 91234 56789",
+    "email": "priya.verma@gmail.com",
+    "company": "",
+    "job_title": "",
+    "address": "Gomti Nagar, Lucknow",
+    "category": "Family",
+    "notes": "Cousin - birthday on 14 March.",
+    "id": "sample02000000000000000000000000",
+    "created_at": "2026-12-08 05:24:04",
+    "updated_at": "2026-12-08 05:24:04"
+  },
+  {
+    "name": "Rohan Mehta",
+    "phone": "+91 99887 76655",
+    "email": "rohan.mehta@designhub.com",
+    "company": "DesignHub Studio",
+    "job_title": "UI/UX Designer",
+    "address": "Pune, Maharashtra",
+    "category": "Friends",
+    "notes": "Met at the college hackathon.",
+    "id": "sample03000000000000000000000000",
+    "created_at": "2026-12-06 05:24:04",
+    "updated_at": "2026-12-06 05:24:04"
+  },
+  {
+    "name": "Sneha Gupta",
+    "phone": "+91 90123 45678",
+    "email": "sneha.gupta@saiket.com",
+    "company": "SaiKet Systems",
+    "job_title": "HR Manager",
+    "address": "Noida, Uttar Pradesh",
+    "category": "Professional",
+    "notes": "Internship coordinator.",
+    "id": "sample04000000000000000000000000",
+    "created_at": "2026-12-02 05:24:04",
+    "updated_at": "2026-12-02 05:24:04"
+  },
+  {
+    "name": "Karan Singh",
+    "phone": "+91 88776 65544",
+    "email": "",
+    "company": "",
+    "job_title": "",
+    "address": "Hazratganj, Lucknow",
+    "category": "Personal",
+    "notes": "Plumber - call for repairs.",
+    "id": "sample05000000000000000000000000",
+    "created_at": "2026-11-27 05:24:04",
+    "updated_at": "2026-11-27 05:24:04"
+  },
+  {
+    "name": "Meera Nair",
+    "phone": "+44 7700 900123",
+    "email": "meera.nair@cloudbridge.co.uk",
+    "company": "CloudBridge Ltd",
+    "job_title": "Product Manager",
+    "address": "London, UK",
+    "category": "Professional",
+    "notes": "",
+    "id": "sample06000000000000000000000000",
+    "created_at": "2026-11-21 05:24:04",
+    "updated_at": "2026-11-21 05:24:04"
+  },
+  {
+    "name": "Ankita Gupta",
+    "phone": "+918115070025",
+    "email": "khushigupta.29104@gmail.com",
+    "company": "Ramswaroop memorial college lucknow",
+    "job_title": "busines analyst",
+    "address": "Kothi usmanpur, haidargrah, Barabanki, K",
+    "category": "Professional",
+    "notes": "",
+    "id": "71317c2766a740fc9aad075b485ff2db",
+    "created_at": "2026-12-11 10:59:48",
+    "updated_at": "2026-12-11 10:59:48"
+  }
+]
